@@ -5,7 +5,7 @@ $hoy = date("Y-m-d H:i:s");
 
 require 'vendor/autoload.php'; // Cargar Composer
 
-    $cliente = new MongoDB\Client("mongodb+srv://tccpcsf_db_user:vfdWGpaSIpvvN5kb@clusterpractica1mongo.o08m1ks.mongodb.net/?appName=CLUSTERPRACTICA1MONGO");
+    $cliente = new MongoDB\Client("mongodb+srv://tccpcsf_db_user:AgroConecta2026@clusterpractica1mongo.o08m1ks.mongodb.net/?appName=CLUSTERPRACTICA1MONGO");
     $db = $cliente->sena;	// Nombre de BD
     $coleccion = $db->aprendices;	//Nombre de la coleccion	
     $resultado = $coleccion->insertOne([

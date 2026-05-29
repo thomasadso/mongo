@@ -5,7 +5,7 @@ $hoy = date("Y-m-d H:i:s");
 require 'vendor/autoload.php';
 
 // ATENCIÓN: Misma cadena de conexión a tu cluster dedicado en Mongo Atlas
-$cliente = new MongoDB\Client("mongodb+srv://tccpcsf_db_user:vfdWGpaSIpvvN5kb@clusterpractica1mongo.o08m1ks.mongodb.net/?appName=CLUSTERPRACTICA1MONGO");
+$cliente = new MongoDB\Client("mongodb+srv://tccpcsf_db_user:AgroConecta2026@clusterpractica1mongo.o08m1ks.mongodb.net/?appName=CLUSTERPRACTICA1MONGO");
 $db = $cliente->sena;
 // Usamos una colección distinta para no mezclar los de la práctica original
 $coleccion = $db->tickets_soporte; 

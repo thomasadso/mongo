@@ -1,7 +1,7 @@
 <?php
 require 'vendor/autoload.php';
 
-$cliente = new MongoDB\Client("mongodb+srv://tccpcsf_db_user:vfdWGpaSIpvvN5kb@clusterpractica1mongo.o08m1ks.mongodb.net/?appName=CLUSTERPRACTICA1MONGO");
+$cliente = new MongoDB\Client("mongodb+srv://tccpcsf_db_user:AgroConecta2026@clusterpractica1mongo.o08m1ks.mongodb.net/?appName=CLUSTERPRACTICA1MONGO");
 $db = $cliente->sena;
 $coleccion = $db->aprendices;
 
